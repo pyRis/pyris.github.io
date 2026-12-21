@@ -4,39 +4,114 @@
     - name: Full Name
       value: Rishu Kumar
     - name: Languages
-      value: English, Hindi, Bengali, German
-
-- title: Education
-  type: time_table
-  contents:
-    - title: Master's
-      institution: Saarland University, Saarbrücken, Germany
-      year: 2025
-      description:
-        - "Field: Language Science and Technology"
-        - "Thesis: Does multilingual training improve the performance for low-resource language summarization?"
-        - "Software Project: BART meets Shakespeare: Automatic Summarization with Deep Learning Methods"
-    - title: Bachelor's
-      institution: Bhagalpur College of Engineering, Bhagalpur, India
-      year: 2018
-      description:
-        - "Field: Computer Science Engineering"
-        - "Major Project: e-Dustbin: A fully automated dustbin using Arduino to optimize route for waste pickup vehicles"
-        - "Minor Project: Finding weakest node in a network for attack and maximum damage using graph theory"
+      value: Hindi & Angika (Native); English (Fluent); German, Bengali, Gujarati, Bhojpuri, Maithili (Intermediate); Czech, French (Beginner)
 
 - title: Academic Interests
   type: nested_list
   contents:
+    - title: Interpretability & Explainability
+      items:
+        - Mechanistic and representation interpretability in LLMs
+        - Explainability by design for reliable decision-making
+        - Understanding multilingual representations and cross-lingual transfer
+    - title: Multilingual NLP & Natural Language Generation
+      items:
+        - Multilingual Models (MoE vs Single Model) and low-resource NLP
+        - Rethinking n-gram based evaluation metrics with modern LLMs
+        - Better multilingual evaluation suites
     - title: Fundamentals of LLMs
       items:
         - Language Learning vs Knowledge
         - Multilingual CoT and Data contamination
-        - Knowledge base integration for training
-    - title: Natural Language Generation
-      items:
-        - Multilingual Models (MoE vs Single Model)
-        - Rethinking n-gram based evaluation metrics with modern LLMs
-        - Better multilingual eval suites
+        - Knowledge base integration and model merging
+
+- title: Education
+  type: time_table
+  contents:
+    - title: European Master's Programme in Language & Communication Technologies
+      institution: Charles University (Prague, CZ) & Saarland University (Saarbrücken, DE)
+      year: Oct 2021 - Mar 2026
+      description:
+        - "Thesis: Does multilingual training improve the performance for low-resource language summarization?"
+        - "Project: Summarization system for context retention in generating theatre scripts with customized GPT-2 beyond 1024 tokens for the THEaiTRE project"
+        - "Project: BART-based summarization system for processing Shakespeare's plays in English and German"
+    - title: B.Tech in Computer Science Engineering
+      institution: Bhagalpur College of Engineering, Bhagalpur, India
+      year: 2014 - 2018
+      description:
+        - "Major Project: e-Dustbin: A fully automated dustbin using Arduino to optimize route for waste pickup vehicles"
+        - "Minor Project: Finding weakest node in a network for attack and maximum damage using graph theory"
+
+- title: Experience
+  type: time_table
+  contents:
+    - title: Research Consultant / Research Scientist
+      institution: Legaleey Inc.
+      year: July 2024; Sep - Dec 2026
+      description:
+        - Developed ML pipelines and trained models to enable explainability by design in legal decision-making
+        - Optimized data preprocessing pipelines, reducing latency by 45% (from 20 seconds to 11 seconds)
+        - Delivered an MVP transitioning from generative AI to an extractive LLM-based architecture while maintaining comparable accuracy and latency
+        - Led the development of an in-house document parsing system to mitigate LLM hallucinations for improved extraction reliability
+    - title: Intern
+      institution: IRIT (Information Retrieval and Information Synthesis), Toulouse
+      year: Apr - Aug 2025
+      description:
+        - Explored the performance difference of LLMs with a knowledge base in comparison to LoRA fine-tuning
+        - Evaluated random context vs. topic-augmented context for inference-time learning
+        - Worked on a model merging library to select optimal merging strategies and parameters
+        - Participated in TREC-iKAT for intent classification and response generation
+    - title: Research Assistant / Jr. Researcher
+      institution: DFKI (Efficient and Explainable NLP Group, MLT)
+      year: Nov 2022 - June 2024
+      description:
+        - Created intentionally erroneous data to evaluate automated summarization metrics
+        - Co-organized the Dialectical and Low-Resource SLT shared task at IWSLT ('23, '24)
+        - Built baseline systems for evaluation and ran the evaluation campaign
+        - Participated in IWSLT shared tasks for low-resource languages ('23, '24)
+    - title: Tutor
+      institution: Saarland University (Language Science & Technology)
+      year: Oct 2022 - Feb 2024
+      description:
+        - Tutor for Neural Networks Theory and Implementations (WS'22) and Statistical NLP (SS'23)
+        - Proposed and trialled "Basic tools for NLP" (bash, git, LaTeX, etc.) in SS'23; confirmed as a regular course in WS'23
+    - title: Research Intern
+      institution: European Live Translator, Charles University (UFAL)
+      year: Aug 2020 - Mar 2022
+      description:
+        - Built pipelines for continuous evaluation of the ELITR-testset and improved SLTev for ASR, MT, and SLT evaluation
+        - Performed domain adaptation and retraining of English and Czech ASR models to improve downstream translation
+        - Maintained bash pipelines connecting ASR, MT, and publishing workers, and stress-tested live demo systems
+        - Created real-time meeting summarization pipelines in collaboration with alfaview and PerVoice
+    - title: Research Assistant
+      institution: Indian Institute of Management Ahmedabad (Production & Quantitative Methods)
+      year: Mar 2018 - Jul 2020
+      description:
+        - Developed lexicon-based models for entity-based sentiment extraction and released an annotated dataset of 12,000+ financial news headlines
+        - Benchmarked GBMs, SVMs, MLPs, GloVe, Word2Vec, and RoBERTa (~91% accuracy, ~93% F1 with RoBERTa)
+        - Validated the effect of news sentiment on overnight aggregate market (NSE 500 index) returns
+
+- title: Technical Knowledge
+  type: map
+  contents:
+    - name: Programming
+      value: Python, C, C++, bash, Matlab, HTML, TS, Rust
+    - name: Frameworks
+      value: PyTorch, TensorFlow, Keras, Scikit-learn, MySQL, Marian
+    - name: Miscellaneous
+      value: LaTeX, SLURM, SGE, *nix
+
+- title: Academic Service & Honors
+  type: list
+  contents:
+    - Program Committee member for IWSLT'23, '24, '25
+    - Student Council Member for Language Science & Technology programme (2022-23)
+    - Emergency reviewer for Workshop on Information Extraction from Scientific Publications @ AACL-IJCNLP 2022
+    - Erasmus+ scholarship (2022-23)
+    - Student volunteer at COLING'22
+    - Student Representative for European Master's Programme in Language Science and Technologies (2021-22)
+    - All India Rank 3,978 in GATE'19 (among 100,000+ candidates) & Rank 419 in IndiaHacks'16 (College Rank 1)
+    - Attended Undergraduate Summer School at CSA Dept., Indian Institute of Science (IISc), Bangalore
 
 - title: Hobbies
   type: list

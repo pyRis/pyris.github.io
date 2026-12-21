@@ -27,7 +27,8 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am a Master's student at Charles University and Saarland University. My research interest are in Multilingual Natural Language Generation (Machine Translation, Summarization) & Evaluation, Robust/Reliable NLP for long-document understanding (Memory vs. Retrieval etc). Currently doing an internship at IRIT (Toulouse) with Prof. Jose Moreno for model merging and RAG. I am also looking for a PhD position in these domain.
+I completed my Master's in Language & Communication Technologies at Charles University and Saarland University (2021–2026). My research interests sit at the intersection of **Interpretability** and **Multilingual NLP**—spanning mechanistic and representation interpretability, explainability by design, Multilingual Natural Language Generation (Machine Translation, Summarization) & Evaluation, and robust, reliable NLP for long-document understanding (Memory vs. Retrieval, hallucination mitigation).
 
+Most recently, I worked as a Research Consultant / Research Scientist at Legaleey Inc., developing explainable ML pipelines, extractive LLM architectures, and in-house document parsing systems for legal decision-making. Previously, I interned at IRIT (Toulouse) with Prof. Jose Moreno on model merging, inference-time learning, and RAG, and worked as a Junior Researcher in the Efficient and Explainable NLP group at DFKI. I am currently looking for a PhD position in interpretability and multilingual NLP.
 
-I am always up for collaboration in these domain, please feel free to reach out via email/DM.
+I am always up for collaboration in these domains—please feel free to reach out via email or DM.
